@@ -11,7 +11,7 @@ Como **administrador** del sistema quiere poder hacer:
 * Podrá editar la información de las asignaturas cuando desee.
 * Desea poder crear y almacenar usuarios.
 * Debe poder borrar usuarios.
-* Podrá editar los usuarios, por si los mismo se lo piden.
+* Podrá editar los usuarios, por si los mismos se lo piden.
 
 Los **usuarios** podrán:
 * Acceder al sistema con su nombre y contraseña.
