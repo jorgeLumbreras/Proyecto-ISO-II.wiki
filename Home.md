@@ -12,6 +12,7 @@ Como **administrador** del sistema quiere poder hacer:
 * Desea poder crear y almacenar usuarios.
 * Debe poder borrar usuarios.
 * Podrá editar los usuarios, por si los mismo se lo piden.
+
 Los **usuarios** podrán:
 * Acceder al sistema con su nombre y contraseña.
 * Podrán matricularse en las asignaturas que deseen. 
